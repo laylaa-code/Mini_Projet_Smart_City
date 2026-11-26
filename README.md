@@ -243,3 +243,20 @@ Ce mini-projet a permis de développer une application simple de gestion des ser
 UrbanLink permet de déclarer un problème, de suivre son traitement et de conserver un historique des interventions réalisées. L'utilisation de React et de MetaMask rend les échanges avec le smart contract accessibles depuis une interface web.
 
 Le projet a été testé sur Hardhat Local avec des données fictives, conformément aux consignes du mini-projet.
+## Vidéo de démonstration
+
+Une vidéo de démonstration est disponible pour présenter le fonctionnement du mini-projet **UrbanLink — Smart City & Blockchain**.
+
+Elle présente les principales étapes réalisées :
+
+- Connexion à MetaMask sur Hardhat Local.
+- Création et consultation d'un signalement urbain.
+- Affectation d'une équipe d'intervention.
+- Mise à jour des statuts : `Reported → Assigned → InProgress → Resolved → Closed`.
+- Consultation de l'historique des interventions.
+- Importation des signalements depuis un fichier Excel.
+- Vérification des tests automatisés avec Hardhat.
+
+**https://drive.google.com/file/d/1UZjo7Six5-HkBsJSDiqgYQLPtN-oYSED/view?usp=drive_link**
+
+La vidéo présente les tests effectués sur le réseau Hardhat Local avec des données fictives.
